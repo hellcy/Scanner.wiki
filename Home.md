@@ -149,3 +149,17 @@ END `
             Clength = null;
         }`
 
+### BeginForm and specify the form details in the shared _LayOut file, so we don't need a form in every View. 
+
+`    @using (Html.BeginForm(actName, ctrlName, FormMethod.Post, new { @id = formId, @class = formClass }))
+`
+
+* specify the form details at the begining
+
+`    if (ViewBag.Title == "Scanner Page")
+    {
+        ctrlName = "Scanner";
+        actName = "Index";
+        formId = "frmMain";
+        formClass = "";
+    }`
