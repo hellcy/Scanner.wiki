@@ -7,14 +7,14 @@ Welcome to the QRcodeScanner wiki!
 * The page is created using ASP.NET.
 
 1. Add jquery into cshtml file, include all jquery script in a @section. So that it can be recognized as a code script, not html.
-* `@section Scripts {
-        <script type="text/javascript">
-            $('#submit').click(
-                function () {
-                    $("#code").submit();
-                });
-        </script>
-    }`
+* `@section Scripts {`
+       ` <script type="text/javascript">`
+          `  $('#submit').click(`
+              ` function () {`
+                 `   $("#code").submit();`
+             `   });`
+     `  </script>`
+  `  }`
 
 2. The page will be directed to the form's action URL when the form is submitted. 
 * `    <form id="code" action="/Scanner/Index" method="post"> </form>`
