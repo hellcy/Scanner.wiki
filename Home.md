@@ -163,3 +163,18 @@ END `
         formId = "frmMain";
         formClass = "";
     }`
+
+### the authentication cookie setter 
+
+* Some pages may contain sensitive information or need to login to have access. Otherwise people can just type the URL and access to them. So we need to check if the user have authorization. To do that, we give a ticket to the users who have logged in, and authorize their username and password by using a setter.
+
+`FormsAuthentication.SetAuthCookie(user.Username + " " + user.passWord, false);`
+
+* To check if they are authorized users
+
+`  if (Request.IsAuthenticated)`
+
+* To exclude unauthorized users from access certain pages, add a tag before the Action
+
+`        [Authorize]
+        public ActionResult SomeAction()`
