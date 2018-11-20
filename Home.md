@@ -83,14 +83,16 @@ The method attribute specifies how to send form-data (the form-data is sent to t
 `
    * open the connection, execute the sql command and retrieve data from the database or insert data into the database depends on your sql command
 
-`                        newCon.Open();
+```
+                        newCon.Open();
                         SqlDataReader rdr2 = newCmd2.ExecuteReader();
                         ViewBag.Upload = "Data uploaded!";
                             rdr.Read();
                             if (!rdr.IsDBNull(0))
                                 model.CoilDetails[i].ID = rdr.GetString(0);
                         model.CoilDetails[0].ID = "";
-                        newCon.Close();`
+                        newCon.Close();
+```
    * store the data in a model and return the View
 
 `            return View(model);
