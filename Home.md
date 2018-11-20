@@ -7,17 +7,21 @@ Welcome to the QRcodeScanner wiki!
 * The page is created using ASP.NET.
 
 1. Add jquery into cshtml file, include all jquery script in a @section. So that it can be recognized as a code script, not html.
-* `@section Scripts {`
-       ` <script type="text/javascript">`
-          `  $('#submit').click(`
-              ` function () {`
-                 `   $("#code").submit();`
-             `   });`
-     `  </script>`
-  `  }`
+```
+@section Scripts {
+        <script type="text/javascript">
+            $('#submit').click(
+               function () {
+                    $("#code").submit();
+                });
+       </script>
+    }
+```
 
 2. The page will be directed to the form's action URL when the form is submitted. 
-* `    <form id="code" action="/Scanner/Index" method="post"> </form>`
+
+`<form id="code" action="/Scanner/Index" method="post"> </form>`
+
 * In the code above, the page will be directed to '/Scanner/Index' when the form is submitted.
 The method attribute specifies how to send form-data (the form-data is sent to the page specified in the action attribute).
 
@@ -40,11 +44,15 @@ The method attribute specifies how to send form-data (the form-data is sent to t
 ### Use ViewBag to pass values from controller to view
 
 * In Controller
+
 `                            ViewBag.Error = "No information found in the database.";
 `
+
 * In View
+
 `        <div style="color:red; font-size:40px">@ViewBag.Error @ViewBag.Upload</div>
 `
+
 ### How to connect to the local SQL database using ASP.NET
 
 * First, in your web.config file
@@ -54,9 +62,11 @@ The method attribute specifies how to send form-data (the form-data is sent to t
    * Initial Catalog: the database that you want to connect to
    * Other parameters can be copy and paste.
 
-`  <connectionStrings>
+```
+  <connectionStrings>
     <add name="GramScanner" connectionString="Data Source=.\EXOSQL2008;Initial Catalog=SYDNEY_TEST;Integrated Security=True" providerName="System.Data.SqlClient" />
-  </connectionStrings>`
+  </connectionStrings>
+```
 
 * Second, in your controller file
    * pass your connection string in a string variable using ConfigurationManager
@@ -90,7 +100,8 @@ The method attribute specifies how to send form-data (the form-data is sent to t
 * use the correct database name
 * use @name to pass variable into sql command
 
-` USE [SYDNEY_TEST]
+```
+ USE [SYDNEY_TEST]
 GO
 SET ANSI_NULLS ON
 GO
@@ -111,7 +122,8 @@ BEGIN
   FROM [GramOnline].[dbo].[TB_BrancheLocs]
   order by [Id]
 	
-END `
+END 
+```
 
 ### Remove all table rows except the headings
 
@@ -137,7 +149,8 @@ END `
 
 ### Use a constructor to initialize variables of a model
 
-`        public CoilModel()
+```
+        public CoilModel()
         {
             Weight = null;
             Width = null;
@@ -147,7 +160,8 @@ END `
             Date_transfer = null;
             Last_stocktake_date = null;
             Clength = null;
-        }`
+        }
+```
 
 ### BeginForm and specify the form details in the shared _LayOut file, so we don't need a form in every View. 
 
@@ -156,13 +170,15 @@ END `
 
 * specify the form details at the begining
 
-`    if (ViewBag.Title == "Scanner Page")
+```
+    if (ViewBag.Title == "Scanner Page")
     {
         ctrlName = "Scanner";
         actName = "Index";
         formId = "frmMain";
         formClass = "";
-    }`
+    }
+```
 
 ### the authentication cookie setter 
 
