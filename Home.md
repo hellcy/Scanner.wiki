@@ -361,4 +361,9 @@ namespace Scanner
     </modules>
 ```
 
+### SessionExpire
+* Before we execute the Action, sometimes we need to check the user information stored in the session, if the session is null then it should redirect to the login page then after successful login the system should automatically redirect to the requested page.
+
+`[SessionExpire]`
+
 
