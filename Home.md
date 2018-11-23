@@ -343,4 +343,22 @@ namespace Scanner
 }
 ```
 
+### More about Authorize
+
+* Sometimes the Authorize doesn't work and Request.IsAuthenticated always returns false, check your web.config file and make sure the following code exists.
+
+```
+    <authentication mode="Forms">
+      <forms loginUrl="~/Home/Index" slidingExpiration="true" timeout="240" />
+    </authentication>
+```
+* Also check the <module> tag and make sure FormAuthentication is not removed
+
+```
+    <modules>
+      <remove name="ApplicationInsightsWebTracking"/>
+      <add name="ApplicationInsightsWebTracking" type="Microsoft.ApplicationInsights.Web.ApplicationInsightsHttpModule, Microsoft.AI.Web" preCondition="managedHandler"/>
+    </modules>
+```
+
 
