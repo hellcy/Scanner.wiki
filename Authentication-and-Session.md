@@ -1,4 +1,5 @@
 # Sometimes you only want certain authorized users to have access to certain pages, so we can give them authentication and store the user information in a session.
+[Back Home](https://github.com/hellcy/Scanner/wiki)
 
 ### the authentication cookie setter 
 
@@ -125,4 +126,4 @@
         }  
     }   
 ```
-
+[Back Home](https://github.com/hellcy/Scanner/wiki)
