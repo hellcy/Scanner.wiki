@@ -2,9 +2,15 @@ Welcome to the QRcodeScanner wiki!
 
 * This page will list all the details and problems I encounter when working on this project.
 
-* This project's goal is to read user input as use it as the keyword, run the search in the SQL database, then retrieve and display data on a webpage.
+* This project's goal is to create a order management website, use QRcode scanners to scan orders, and perform some actions including:
 
-* The page is created using ASP.NET.
+    * retrieve certain order details from database and display it.
+    * insert new order details into the database.
+    * search order details by their categories or status.
+
+* Besides, a logging in system is also included, only authorized users can access certain pages.
+
+* The page is created using ASP.NET MVC.
 
 1. Add jquery into cshtml file, include all jquery script in a @section. So that it can be recognized as a code script, not html.
 ```
