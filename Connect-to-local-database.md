@@ -116,7 +116,7 @@
             }
 ```
 
-*Now in your sql procedure:
+* Now in your sql procedure:
 
 ```
 USE [GramOnline]
