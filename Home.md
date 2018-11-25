@@ -12,7 +12,7 @@ Welcome to the QRcodeScanner wiki!
 
 * The page is created using ASP.NET MVC.
 
-1. Add jquery into cshtml file, include all jquery script in a @section. So that it can be recognized as a code script, not html.
+### Add jquery into cshtml file, include all jquery script in a @section. So that it can be recognized as a code script, not html.
 ```
 @section Scripts {
         <script type="text/javascript">
@@ -24,7 +24,7 @@ Welcome to the QRcodeScanner wiki!
     }
 ```
 
-2. The page will be directed to the form's action URL when the form is submitted. 
+### The page will be directed to the form's action URL when the form is submitted. 
 
 `<form id="code" action="/Scanner/Index" method="post"> </form>`
 
