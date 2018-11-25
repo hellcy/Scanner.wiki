@@ -1,4 +1,5 @@
 # Jquery
+[Back Home](https://github.com/hellcy/Scanner/wiki)
 
 ### Add jquery into cshtml file, include all jquery script in a @section. So that it can be recognized as a code script, not html.
 ```
@@ -21,3 +22,5 @@
 
 `            $('#ID').on('paste input', function () {
 `
+
+[Back Home](https://github.com/hellcy/Scanner/wiki)
