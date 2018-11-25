@@ -12,24 +12,15 @@ Welcome to the QRcodeScanner wiki!
 
 * The page is created using ASP.NET MVC.
 
-### Add jquery into cshtml file, include all jquery script in a @section. So that it can be recognized as a code script, not html.
-```
-@section Scripts {
-        <script type="text/javascript">
-            $('#submit').click(
-               function () {
-                    $("#code").submit();
-                });
-       </script>
-    }
-```
+* [jQuery](https://github.com/hellcy/Scanner/wiki/jQuery)
 
 ### The page will be directed to the form's action URL when the form is submitted. 
 
 `<form id="code" action="/Scanner/Index" method="post"> </form>`
 
-* In the code above, the page will be directed to '/Scanner/Index' when the form is submitted.
-The method attribute specifies how to send form-data (the form-data is sent to the page specified in the action attribute).
+* In the code above, the page will be directed to '/Scanner/Index' when the form is submitted. 'Scanner' is the controller and 'Index' is one action inside that controller.
+
+* The method attribute specifies how to send form-data (the form-data is sent to the page specified in the action attribute).
 
 ### The form-data can be sent as URL variables (with method="get") or as HTTP post transaction (with method="post").
 
