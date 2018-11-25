@@ -1,4 +1,5 @@
 ### The page will be directed to the form's action URL when the form is submitted. 
+[Back Home](https://github.com/hellcy/Scanner/wiki)
 
 `<form id="code" action="/Scanner/Index" method="post"> </form>`
 
@@ -131,3 +132,4 @@ namespace Scanner
 }
 }
 ```
+[Back Home](https://github.com/hellcy/Scanner/wiki)
