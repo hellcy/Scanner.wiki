@@ -62,3 +62,49 @@
 * gets value from a controller using Request.QueryString
 
 `string SeqNo = Request.QueryString["ID"] + " from controller";`
+
+### SessionExpire
+* Before we execute the Action, sometimes we need to check the user information stored in the session, if the session is null then it should redirect to the login page then after successful login the system should automatically redirect to the requested page.
+
+`[SessionExpire]`
+* In App_Start/FilterConfig
+
+```
+        public class SessionExpireAttribute : ActionFilterAttribute
+        {
+            public override void OnActionExecuting(ActionExecutingContext filterContext)
+            {
+                HttpContext ctx = HttpContext.Current;
+                // check  sessions here
+                if (HttpContext.Current.Session["User"] == null)
+                {
+                    filterContext.Result = new RedirectResult("~");
+                    return;
+                }
+                base.OnActionExecuting(filterContext);
+            }
+        }
+```
+* If you want to store the returned URL and back to this page after user have logged in.
+
+```
+    public override void OnActionExecuting(ActionExecutingContext filterContext)  
+    {  
+  
+  
+        if (HttpContext.Current.Session["UserInfo"] == null)  
+        {  
+            FormsAuthentication.SignOut();  
+           filterContext.Result =  
+          new RedirectToRouteResult(new RouteValueDictionary   
+            {  
+             { "action", "Index" },  
+            { "controller", "Login" },  
+            { "returnUrl", filterContext.HttpContext.Request.RawUrl}  
+             });  
+  
+            return;  
+        }  
+    }   
+```
+
