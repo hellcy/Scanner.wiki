@@ -1,4 +1,5 @@
-### How to connect to the local SQL database using ASP.NET
+# How to connect to the local SQL database using ASP.NET
+[Back Home](https://github.com/hellcy/Scanner/wiki)
 
 * First, in your web.config file
 
@@ -144,3 +145,4 @@ SELECT * FROM dbo.WORKSORD_HDR WHERE username = @username
 
 END
 ```
+[Back Home](https://github.com/hellcy/Scanner/wiki)
