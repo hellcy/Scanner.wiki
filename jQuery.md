@@ -12,3 +12,12 @@
     }
 ```
 
+
+### Remove all table rows except the headings
+
+`                $('#data').find("tr:gt(0)").remove(); //remove all table rows except the headings
+`
+### trigger an event whenever the user wants to paste data or enter input 
+
+`            $('#ID').on('paste input', function () {
+`
