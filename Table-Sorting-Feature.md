@@ -1,4 +1,5 @@
 ## Sometimes we need some sorting features if one table is too large and contain too many records.
+[Back Home](https://github.com/hellcy/Scanner/wiki)
 
 ### Next Page, Previous Page and total number of records.
 
@@ -403,3 +404,4 @@ END
                             <td style="width:30px;font-weight:bold;"><a onclick="orderToggle('SEQNO','Number')">Sequence No<span id="SEQNO_ord" style="float:right;color:green;display:none;"></span></a></td>
                         }
 ```
+[Back Home](https://github.com/hellcy/Scanner/wiki)
