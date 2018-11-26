@@ -17,3 +17,4 @@ Welcome to the QRcodeScanner wiki!
 * [Connect to local database](https://github.com/hellcy/Scanner/wiki/Connect-to-local-database)
 * [MVC trivia](https://github.com/hellcy/Scanner/wiki/MVC-trivia)
 * [Authentication and Session](https://github.com/hellcy/Scanner/wiki/Authentication-and-Session)
+* [Table Sorting features](https://github.com/hellcy/Scanner/wiki/Table-Sorting-Feature)
