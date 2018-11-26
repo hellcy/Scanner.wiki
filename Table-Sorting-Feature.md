@@ -404,4 +404,19 @@ END
                             <td style="width:30px;font-weight:bold;"><a onclick="orderToggle('SEQNO','Number')">Sequence No<span id="SEQNO_ord" style="float:right;color:green;display:none;"></span></a></td>
                         }
 ```
+
+### html DataList tag
+* Allow you to type part of the options to narrow the results, very useful when there is a huge dropdown list.
+```
+                        @Html.TextBoxFor(o => o.workOrder_HDRs[0].X_CATEGORY, new { style = "width:200px;", list = "categoryList"})
+                        <datalist id="categoryList" size="3">
+                            @if (Model.CategoryList != null)
+                            {
+                                foreach (var category in Model.CategoryList)
+                                {
+                                    <option value="@category" />
+                                }
+                            }
+                        </datalist>
+``` 
 [Back Home](https://github.com/hellcy/Scanner/wiki)
