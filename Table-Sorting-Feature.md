@@ -297,3 +297,109 @@ if (orders.workOrder_HDRs != null)
         $("#frmMain").submit();
     }
 ```
+
+# Sort table by their columns
+
+* Because we have parameter called SortCol to track which column users want to sort, so we can perform such sql commands in the sql.
+
+```
+USE [GramOnline]
+GO
+/****** Object:  StoredProcedure [dbo].[proc_GetWorkOrders]    Script Date: 26/11/2018 11:38:09 AM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+-- =============================================
+-- Author:		<Charles CHENG>
+-- Create date: <20/11/2018,,>
+-- Description:	<Description,,>
+-- =============================================
+ALTER PROCEDURE [dbo].[proc_GetWorkOrders] 
+@Role as varchar(30),
+@UserName as varchar(50),
+@pageNum as int = 1,
+@rowsPerPage as int = 1,
+@sortCol as varchar(100),
+@sortColType as varchar(100) = 'String',
+@whereStr as varchar(1000) = '',
+@orderBy as varchar(100) = '',
+@table as varchar(100) = '',
+@selStr as varchar(1000) = ''
+AS
+BEGIN
+	-- SET NOCOUNT ON added to prevent extra result sets from
+	-- interfering with SELECT statements.
+	SET NOCOUNT ON;
+	if @sortCol <> 'DefaultSort' 
+		set @orderBy = @sortCol + ' '+@orderBy
+	else
+		set @orderBy = 'SEQNO asc'
+		--set @sortCol = 'SEQNO'
+	--if @sortCol = 'DefaultSort'
+	--	set @sortCol = 'SEQNO'
+
+
+	if @whereStr <> ''
+		set @whereStr = 'where ' +
+		'case when SEQNO is null then '''' else cast(SEQNO as varchar(20)) end +' +
+		'case when BILLCODE is null then '''' else BILLCODE end +' +
+		'case when PRODCODE is null then '''' else PRODCODE +'' '' end +' +
+		'case when BATCHCODE is null then '''' else BATCHCODE +'' '' end +' +		
+		'case when NOTES is null then '''' else NOTES end +' +
+		'case when REFERENCE is null then '''' else REFERENCE  end +' +
+		'case when STAFFNO is null then '''' else cast(STAFFNO as varchar(20)) end +' +
+		'case when X_BR_ORDER is null then '''' else cast(X_BR_ORDER as varchar(20)) end +' +
+		'case when X_BR_ACCNO is null then '''' else X_BR_ACCNO end +' +
+		'case when X_BR_INVNO is null then '''' else X_BR_INVNO end +' +
+		'case when X_BR is null then '''' else X_BR end +' +
+		'case when X_CATEGORY is null then '''' else X_CATEGORY end +' +
+		'case when ORDSTATUS is null then '''' else cast(ORDSTATUS as varchar(20)) end ' +
+		' like ''%'+lower(@whereStr)+'%'' '			
+		
+
+	  exec dbo.proc_table_paging_new @pageNum,
+		 @rowsPerPage,
+		 @sortCol,
+		 @sortColType,
+		 @whereStr, 
+		 @orderBy,
+		 @table,
+		 @selStr		 
+END
+
+```
+
+* handle the sortCol in controller
+```
+            if (string.IsNullOrEmpty(orders.sortCol))
+            {
+                if ((Request.Form["actReq"] != null) && (Request.Form["actReq"].ToString() == "f"))
+                {
+                    var rowsCnt = (Session[Request.Form["frmName"].ToString()] != null) ? ((DataTable)Session[Request.Form["frmName"].ToString()]).Rows.Count : 0;
+                    if ((Request.Form["rows"] != null) && (Request.Form["rows"].ToString() != ""))
+                    {
+                        rowsCnt = Convert.ToInt32(Request.Form["rows"]);
+                    }
+
+                    fillCurrTable(Request.Form["frmName"].ToString(), rowsCnt);
+                }
+
+                orders.sortCol = "DefaultSort";
+                orders.sortColType = "Number";
+                orders.rowsPerPage = 15;
+                orders.pageNum = 1;
+                orders.orderBy = "glyphicon glyphicon-arrow-up";
+            }
+```
+* toggle a green arrow to indicate which column is being sorted.
+```
+                        @if (Model.sortCol == "SEQNO")
+                        {
+                            <td style="width:30px;font-weight:bold;"><a onclick="orderToggle('SEQNO','Number')">Sequence No<span id="SEQNO_ord" style="float:right;color:green;" class="@Model.orderBy"></span></a></td>
+                        }
+                        else
+                        {
+                            <td style="width:30px;font-weight:bold;"><a onclick="orderToggle('SEQNO','Number')">Sequence No<span id="SEQNO_ord" style="float:right;color:green;display:none;"></span></a></td>
+                        }
+```
