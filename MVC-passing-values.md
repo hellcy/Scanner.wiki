@@ -132,4 +132,23 @@ namespace Scanner
 }
 }
 ```
+
+### When a model is initialize ints will set to 0, if you want a different default value initialize them at the Model.
+`        public int statusSort { get; set; } = -1;
+`
+* Or create a constructor.
+```
+        public CoilModel()
+        {
+            Weight = null;
+            Width = null;
+            Gauge = null;
+            Order = null;
+            Date_inwh = null;
+            Date_transfer = null;
+            Last_stocktake_date = null;
+            Clength = null;
+            Count = 0;
+        }
+```
 [Back Home](https://github.com/hellcy/Scanner/wiki)
