@@ -3,7 +3,7 @@
 
 * I need to generate a barcode from a string and print it. But it is hard for me think of a way to transfer a string into a barcode and save it as a image. So I looked up online and found a package about [Render Barcode](https://github.com/ScoreBig/barcoderender) . 
 
-* But I don't know how to use it, then I realize it is a nuget package, so I searched in the Nuget manager and installed it in Visual Studio. To install a Nuget package, in your visual studio IDE, click Tools-> NuGet package manager -> manage NuGet package for solution, and under Browse tab, search for the package you want to install and click Install button to the right. It may take sometime to finish install depends on your solution.
+* But I don't know how to use it, then I realize it is a Nuget package, so I searched in the Nuget manager and installed it in Visual Studio. To install a Nuget package, in your visual studio IDE, click **Tools** -> **NuGet package manager** -> **manage NuGet package for solution**, and under **Browse** tab, search for the package you want to install and click **Install** button to the right. It may take sometime to finish install depends on your solution.
 
 * Then I try to use it and managed to saved my string into a System.Drawing.Image variable
 
