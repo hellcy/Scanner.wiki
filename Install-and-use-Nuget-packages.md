@@ -1,4 +1,5 @@
 ## Sometimes we need the help from others to make our code more efficient and powerful.
+[Back Home](https://github.com/hellcy/Scanner/wiki)
 
 * I need to generate a barcode from a string and print it. But it is hard for me think of a way to transfer a string into a barcode and save it as a image. So I looked up online and found a package about [Render Barcode](https://github.com/ScoreBig/barcoderender) . 
 
@@ -53,3 +54,4 @@ So I added the following code and a private variable at the beginning.
            mywindow.print();
            mywindow.close();
 ```
+[Back Home](https://github.com/hellcy/Scanner/wiki)
