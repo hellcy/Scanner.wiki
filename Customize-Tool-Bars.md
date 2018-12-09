@@ -7,5 +7,5 @@
 
 * Under Commands tab you can create your own menu and add buttons in it. And change the order of buttons.
 
-* [Back](https://github.com/hellcy/Scanner/wiki/Use-Visual-Studio-Efficiently)
+[Back](https://github.com/hellcy/Scanner/wiki/Use-Visual-Studio-Efficiently)
 
