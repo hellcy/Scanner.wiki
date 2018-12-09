@@ -8,3 +8,4 @@
 
 * Restart debug mode and the problem should be solved.
 
+[Back](https://github.com/hellcy/Scanner/wiki/Use-Visual-Studio-Efficiently)
