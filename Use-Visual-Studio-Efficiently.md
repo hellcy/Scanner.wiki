@@ -6,4 +6,4 @@
 
 * [Install and Use Nuget package](https://github.com/hellcy/Scanner/wiki/Install-and-use-Nuget-packages)
 
-* 
+* [Can't See Class Level Variables When Debugging in Visual Studio 2017](https://github.com/hellcy/Scanner/wiki/Can't-See-Class-Level-Variables-When-Debugging-in-Visual-Studio-2017)
