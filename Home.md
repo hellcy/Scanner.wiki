@@ -29,3 +29,4 @@ Welcome to the QRcodeScanner wiki!
 * [Authentication and Session](https://github.com/hellcy/Scanner/wiki/Authentication-and-Session)
 * [Table Sorting features](https://github.com/hellcy/Scanner/wiki/Table-Sorting-Feature)
 * [Install and use Nuget packages](https://github.com/hellcy/Scanner/wiki/Install-and-use-Nuget-packages)
+* [Use Visual Studio Efficiently](https://github.com/hellcy/Scanner/wiki/Use-Visual-Studio-Efficiently)
