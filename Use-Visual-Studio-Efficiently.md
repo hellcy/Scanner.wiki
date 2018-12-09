@@ -1,0 +1,4 @@
+### When first use Visual Studio to build a project, its easy to get lost because of the complex interface such as tool bars, bugging mode and etc.
+
+### This page will list all the problems and details I found when using Visual Studio as my IDE to build my Scanner project.
+
