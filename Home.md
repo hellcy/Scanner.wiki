@@ -28,4 +28,5 @@ Welcome to the QRcodeScanner wiki!
 * [MVC trivia](https://github.com/hellcy/Scanner/wiki/MVC-trivia)
 * [Authentication and Session](https://github.com/hellcy/Scanner/wiki/Authentication-and-Session)
 * [Table Sorting features](https://github.com/hellcy/Scanner/wiki/Table-Sorting-Feature)
+* [Barcodes and printing features](https://github.com/hellcy/Scanner/wiki/Barcode-and-printing-features)
 * [Use Visual Studio Efficiently](https://github.com/hellcy/Scanner/wiki/Use-Visual-Studio-Efficiently)
