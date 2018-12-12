@@ -26,5 +26,6 @@ BarcodeMetrics barcodeMetrics = QRcode.GetDefaultMetrics(150);
                         imgBytes = turnImageToByteArray(img_Barcode);
                         imgString = Convert.ToBase64String(imgBytes);
                         slits.Barcodes[i - 1] = String.Format("<img src=\"data:image/png;base64,{0}\"/>",imgString);
+```
 
 [Back Home](https://github.com/hellcy/Scanner/wiki)
