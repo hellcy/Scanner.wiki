@@ -2,7 +2,7 @@ Welcome to the QRcodeScanner wiki!
 
 * This page will list all the details and problems I encounter when working on this project.
 
-* This project's goal is to create a order management website, currently the workers are putting coils everywhere and it is hard to find a particular product. This management system will tell you where to put and find them. Also, it will track down the quantity of the raw materials and the workers who check them.
+* This project's goal is to create a order management website, currently the workers are putting coils everywhere and it is hard to find a particular product. This management system will tell you where to put and find them. Also, it will track down the quantity of the raw materials and the workers who check them. More details can be read [here](https://github.com/hellcy/Scanner/wiki/Project-Details).
 
 ## Breakdown procedures
 
