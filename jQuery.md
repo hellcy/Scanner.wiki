@@ -26,4 +26,6 @@
 ## jQuery context menu plugin
 [plugin website](https://swisnl.github.io/jQuery-contextMenu//)
 This is a jQuery plugin which you can install via Nuget package installer. It will help you to create a right-clicked menu.
+
+
 [Back Home](https://github.com/hellcy/Scanner/wiki)
