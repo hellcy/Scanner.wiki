@@ -20,4 +20,6 @@
 
 * Put a tablet in the factory, whenever we receive an order, we send out a notification to the factory, The workers catch the order and starting their production. once they finished the order they click a finish button, and the office staff would also received a notification. So we don't need to go to the factory every time. We could also monitor how long they finish each order.
 
+* Currently there is no internet connection in either the factory or the warehouse, so the workers cannot update the database. Also, we need a coil slits organizing rules to arrange the coils, give each and every coil a best suitable place. Put the most popular colors at the place close to the machine and east to find.
+
 [Back to Home](https://github.com/hellcy/Scanner/wiki)
