@@ -30,3 +30,5 @@ Welcome to the QRcodeScanner wiki!
 * [Table Sorting features](https://github.com/hellcy/Scanner/wiki/Table-Sorting-Feature)
 * [Barcodes and printing features](https://github.com/hellcy/Scanner/wiki/Barcode-and-printing-features)
 * [Use Visual Studio Efficiently](https://github.com/hellcy/Scanner/wiki/Use-Visual-Studio-Efficiently)
+* [Read, Write and Save files](https://github.com/hellcy/Scanner/wiki/Read,-Write-and-Save-files)
+
