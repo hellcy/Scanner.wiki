@@ -71,4 +71,6 @@ else if (extension.Equals(".csv"))
                     }
 ```
 
+* Sometimes it will be access permission issues when you are trying to access the file you saved at some directory in the server. You need to check the properties of the folder containing the file you want to access, and give full control to the IIS users.
+
 [Back Home](https://github.com/hellcy/Scanner/wiki)
