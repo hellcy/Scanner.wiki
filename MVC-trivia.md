@@ -47,4 +47,7 @@
         formClass = "";
     }
 ```
+
+### BeginForm can specify the method of request GET or POST. But redirect can only has GET request.
+
 [Back Home](https://github.com/hellcy/Scanner/wiki)
