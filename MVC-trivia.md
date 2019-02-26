@@ -50,4 +50,10 @@
 
 ### BeginForm can specify the method of request GET or POST. But redirect can only has GET request.
 
+### 'Static' keyword
+
+* static is a keyword used to describe how objects are managed in memory. It means that the static object belongs specifically to the class, instead of instances of that class. Variables, methods, and nested classes can be static.
+
+* Think of a class for a book. How many instances of class 'Book' could there be? If we created a variable for page count and did not make it static, that variable would be re-used every time a new instance of the 'Book' class was created. Instead, we can make the variable static and make it part of the class itself. The same holds true for classes themselves. A static class is really a class within a class. In fact, static classes are often called static nested classes.
+
 [Back Home](https://github.com/hellcy/Scanner/wiki)
