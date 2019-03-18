@@ -39,6 +39,8 @@
 
 * In Model, make sure the column names and dataTypes are exactly the same as they are in SQL database. Also, make all variables nullable except string.
 
+* Make sure capitalize all variables!!
+
 ```
         public Nullable<int> SEQNO { get; set; }
         public string BILLCODE { get; set; }
