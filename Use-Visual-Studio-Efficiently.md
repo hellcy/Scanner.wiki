@@ -9,3 +9,7 @@
 * [Can't See Class Level Variables When Debugging in Visual Studio 2017](https://github.com/hellcy/Scanner/wiki/Can't-See-Class-Level-Variables-When-Debugging-in-Visual-Studio-2017)
 
 * [Customize Toolbars](https://github.com/hellcy/Scanner/wiki/Customize-Tool-Bars)
+
+## “The breakpoint will not currently be hit. The source code is different from the original version.” when debugging
+
+* Right click on the project folder inside the solution explorer and choose to Clean. Build a new version of the project and the breakpoint will work again.
