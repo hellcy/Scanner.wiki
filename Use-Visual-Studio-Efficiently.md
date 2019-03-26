@@ -13,3 +13,9 @@
 ## “The breakpoint will not currently be hit. The source code is different from the original version.” when debugging
 
 * Right click on the project folder inside the solution explorer and choose to Clean. Build a new version of the project and the breakpoint will work again.
+
+## intellisense not working for javascript
+
+* This is because of the new javascript language service http://aka.ms/JavaScriptExperimental
+
+* To disable and bring back JS, go to: Tools - Options - text editor - Javascript/Typescript - Language service - General and disable the very first option.
